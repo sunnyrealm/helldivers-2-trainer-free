@@ -18,7 +18,7 @@ Trainer for Helldivers 2 with unlimited medals, super credits, samples, and all 
 
 ## Download
 
-[![Download v2.0.1](https://img.shields.io/badge/Download_v2.0.1-ec4899?style=for-the-badge&logoColor=white)](https://forumconnect.uk/helldivers2trainer)
+[![Download v2.0.1](https://img.shields.io/badge/Download_v2.0.1-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/helldivers2trainer)
 
 > The archive password is shown on the download page.
 
